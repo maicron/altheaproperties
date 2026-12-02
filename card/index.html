@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>Althea Properties Milano — Restiamo in contatto</title>
+<meta name="theme-color" content="#600114">
+<style>
+  @font-face { font-family: Montserrat; src: url(../Montserrat-Light.ttf); font-weight: 300; font-display: swap; }
+  :root { --oro: #d8bfa3; --filo: rgba(216, 191, 163, .4); }
+  html { min-height: 100%; background: #43000d; }
+  body {
+    min-height: 100vh; margin: 0; box-sizing: border-box; padding: 56px 36px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    background: radial-gradient(ellipse 90% 75% at 50% 42%, #7d0b22 0%, #600114 48%, #43000d 100%);
+    color: #fff; font: 300 15px/1.7 Montserrat, "Century Gothic", sans-serif; text-align: center;
+  }
+  body::before { content: ""; position: fixed; inset: 20px; border: 1px solid var(--filo); pointer-events: none; }
+  img { display: block; width: min(64vw, 320px); height: auto; }
+  h1 { margin: 34px 0 0; font: inherit; font-size: 13px; letter-spacing: .34em; margin-right: -.34em; color: var(--oro); }
+  .rombo { display: flex; align-items: center; gap: 12px; margin: 20px 0 26px; }
+  .rombo::before, .rombo::after { content: ""; width: 56px; height: 1px; background: var(--filo); }
+  .rombo i { width: 7px; height: 7px; border: 1px solid var(--oro); transform: rotate(45deg); }
+  .nome { margin: 0 0 22px; font-size: 16px; letter-spacing: .12em; }
+  .salva {
+    display: inline-block; padding: 14px 30px; margin-bottom: 30px;
+    background: var(--oro); color: #43000d; font-size: 12px; letter-spacing: .24em; text-decoration: none;
+    transition: background-color .25s;
+  }
+  .salva:hover, .salva:focus-visible { background: #e8d5c0; }
+  ul { list-style: none; margin: 0; padding: 0; width: min(100%, 340px); }
+  li + li { border-top: 1px solid var(--filo); }
+  ul a { display: block; padding: 14px 0; color: inherit; text-decoration: none; }
+  ul span { display: block; font-size: 11px; letter-spacing: .24em; color: var(--oro); }
+  ul a:hover strong, ul a:focus-visible strong { border-bottom: 1px solid var(--oro); }
+  strong { font-weight: 300; }
+  @media (max-width: 480px) {
+    body { padding: 48px 32px; }
+    body::before { inset: 14px; }
+  }
+</style>
+</head>
+<body>
+  <img src="../logo.png?v=2" width="750" height="510" alt="Althea Properties Milano">
+  <h1>RESTIAMO IN CONTATTO</h1>
+  <div class="rombo" aria-hidden="true"><i></i></div>
+  <p class="nome">Valentina Gionfola</p>
+  <a class="salva" href="althea-properties.vcf" download>SALVA IL CONTATTO</a>
+  <ul>
+    <li><a href="tel:+393884224554"><span>CHIAMACI</span><strong>+39 388 422 4554</strong></a></li>
+    <li><a href="mailto:info@altheaproperties.it"><span>SCRIVICI</span><strong>info@altheaproperties.it</strong></a></li>
+    <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Via+Antonio+Fogazzaro+1+20135+Milano"><span>VIENI A TROVARCI</span><strong>Via Antonio Fogazzaro 1<br>20135 Milano</strong></a></li>
+    <li><a href="https://altheaproperties.it/"><span>IL SITO</span><strong>altheaproperties.it</strong></a></li>
+  </ul>
+</body>
+</html>

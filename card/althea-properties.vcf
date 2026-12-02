@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Gionfola;Valentina;;;
+FN:Valentina Gionfola
+ORG:Althea Properties Milano
+TEL;TYPE=WORK,VOICE:+39 388 422 4554
+EMAIL;TYPE=WORK,INTERNET:info@altheaproperties.it
+ADR;TYPE=WORK:;;Via Antonio Fogazzaro 1;Milano;MI;20135;Italia
+URL:https://altheaproperties.it
+END:VCARD

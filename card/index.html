@@ -23,17 +23,15 @@
     color: #fff;
   }
   img { display: block; width: min(60vw, 280px); height: auto; }
-  .sopra { margin: 28px 0 0; font-size: 11px; letter-spacing: .34em; margin-right: -.34em; color: var(--oro); }
-  .slogan { margin: 16px 0 0; max-width: 340px; font: inherit; font-size: 20px; line-height: 1.45; letter-spacing: .02em; text-wrap: balance; }
-  .slogan em { font-style: normal; color: var(--oro); white-space: nowrap; }
-  .benvenuto { margin: 16px 0 0; font-size: 14px; opacity: .85; }
+  .slogan { margin: 30px 0 0; max-width: 340px; font: inherit; font-size: 20px; line-height: 1.45; letter-spacing: .02em; text-wrap: balance; }
+  .benvenuto { margin: 10px 0 0; font-size: 14px; color: var(--oro); }
 
   /* Parte bassa: chiara, scritte bordeaux */
   .basso { padding: 36px 32px 48px; display: flex; flex-direction: column; align-items: center; }
   .rombo { display: flex; align-items: center; gap: 12px; margin: 0 0 18px; }
   .rombo::before, .rombo::after { content: ""; width: 56px; height: 1px; background: var(--linea); }
   .rombo i { width: 7px; height: 7px; border: 1px solid var(--bordeaux); transform: rotate(45deg); }
-  .nome { margin: 0 0 22px; font-size: 17px; letter-spacing: .12em; color: var(--bordeaux); }
+  .nome { margin: 0 0 22px; font-size: 22px; letter-spacing: .12em; color: var(--bordeaux); }
   .salva {
     display: inline-block; padding: 14px 30px;
     background: var(--bordeaux); color: #fff; font-size: 12px; letter-spacing: .24em; text-decoration: none;
@@ -55,9 +53,8 @@
 <body>
   <header class="alto">
     <img src="../logo.png?v=2" width="750" height="510" alt="Althea Properties Milano">
-    <p class="sopra">REAL ESTATE · MILANO</p>
-    <h1 class="slogan">Selezioniamo proprietà straordinarie<br><em>per chi cerca più di una casa.</em></h1>
-    <p class="benvenuto">Ogni casa inizia da un incontro.<br>Restiamo in contatto.</p>
+    <h1 class="slogan">Per chi cerca più di una casa.</h1>
+    <p class="benvenuto">Restiamo in contatto.</p>
   </header>
   <main class="basso">
     <div class="rombo" aria-hidden="true"><i></i></div>

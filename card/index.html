@@ -8,50 +8,69 @@
 <meta name="theme-color" content="#600114">
 <style>
   @font-face { font-family: Montserrat; src: url(../Montserrat-Light.ttf); font-weight: 300; font-display: swap; }
-  :root { --oro: #d8bfa3; --filo: rgba(216, 191, 163, .4); }
-  html { min-height: 100%; background: #43000d; }
-  body {
-    min-height: 100vh; margin: 0; box-sizing: border-box; padding: 56px 36px;
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    background: radial-gradient(ellipse 90% 75% at 50% 42%, #7d0b22 0%, #600114 48%, #43000d 100%);
-    color: #fff; font: 300 15px/1.7 Montserrat, "Century Gothic", sans-serif; text-align: center;
+  :root {
+    --bordeaux: #600114; --oro: #d8bfa3; --filo: rgba(216, 191, 163, .4);
+    --crema: #f7f2ec; --testo: #3b1219; --linea: rgba(96, 1, 20, .14);
   }
-  body::before { content: ""; position: fixed; inset: 20px; border: 1px solid var(--filo); pointer-events: none; }
-  img { display: block; width: min(64vw, 320px); height: auto; }
-  h1 { margin: 34px 0 0; font: inherit; font-size: 13px; letter-spacing: .34em; margin-right: -.34em; color: var(--oro); }
-  .rombo { display: flex; align-items: center; gap: 12px; margin: 20px 0 26px; }
-  .rombo::before, .rombo::after { content: ""; width: 56px; height: 1px; background: var(--filo); }
-  .rombo i { width: 7px; height: 7px; border: 1px solid var(--oro); transform: rotate(45deg); }
-  .nome { margin: 0 0 22px; font-size: 16px; letter-spacing: .12em; }
+  html { background: var(--crema); }
+  body { margin: 0; font: 300 15px/1.7 Montserrat, "Century Gothic", sans-serif; text-align: center; color: var(--testo); }
+
+  /* Parte alta: bordeaux */
+  .alto {
+    padding: 52px 32px 46px;
+    display: flex; flex-direction: column; align-items: center;
+    background: radial-gradient(ellipse 110% 90% at 50% 30%, #7d0b22 0%, #600114 55%, #43000d 100%);
+    color: #fff;
+  }
+  img { display: block; width: min(60vw, 280px); height: auto; }
+  .sopra { margin: 28px 0 0; font-size: 11px; letter-spacing: .34em; margin-right: -.34em; color: var(--oro); }
+  .slogan { margin: 16px 0 0; max-width: 340px; font: inherit; font-size: 20px; line-height: 1.45; letter-spacing: .02em; text-wrap: balance; }
+  .slogan em { font-style: normal; color: var(--oro); white-space: nowrap; }
+  .benvenuto { margin: 16px 0 0; font-size: 14px; opacity: .85; }
+
+  /* Parte bassa: chiara, scritte bordeaux */
+  .basso { padding: 36px 32px 48px; display: flex; flex-direction: column; align-items: center; }
+  .rombo { display: flex; align-items: center; gap: 12px; margin: 0 0 18px; }
+  .rombo::before, .rombo::after { content: ""; width: 56px; height: 1px; background: var(--linea); }
+  .rombo i { width: 7px; height: 7px; border: 1px solid var(--bordeaux); transform: rotate(45deg); }
+  .nome { margin: 0 0 22px; font-size: 17px; letter-spacing: .12em; color: var(--bordeaux); }
   .salva {
-    display: inline-block; padding: 14px 30px; margin-bottom: 30px;
-    background: var(--oro); color: #43000d; font-size: 12px; letter-spacing: .24em; text-decoration: none;
+    display: inline-block; padding: 14px 30px;
+    background: var(--bordeaux); color: #fff; font-size: 12px; letter-spacing: .24em; text-decoration: none;
     transition: background-color .25s;
   }
-  .salva:hover, .salva:focus-visible { background: #e8d5c0; }
+  .salva:hover, .salva:focus-visible { background: #7d0b22; }
+  .nota { margin: 12px 0 34px; font-size: 12px; opacity: .7; }
+  .titoletto { margin: 0 0 6px; font-size: 11px; letter-spacing: .3em; margin-right: -.3em; color: var(--bordeaux); }
   ul { list-style: none; margin: 0; padding: 0; width: min(100%, 340px); }
-  li + li { border-top: 1px solid var(--filo); }
+  li + li { border-top: 1px solid var(--linea); }
   ul a { display: block; padding: 14px 0; color: inherit; text-decoration: none; }
-  ul span { display: block; font-size: 11px; letter-spacing: .24em; color: var(--oro); }
-  ul a:hover strong, ul a:focus-visible strong { border-bottom: 1px solid var(--oro); }
+  ul span { display: block; font-size: 11px; letter-spacing: .24em; color: var(--bordeaux); opacity: .8; }
   strong { font-weight: 300; }
-  @media (max-width: 480px) {
-    body { padding: 48px 32px; }
-    body::before { inset: 14px; }
-  }
+  ul a:hover strong, ul a:focus-visible strong { border-bottom: 1px solid var(--bordeaux); }
+
+  @media (max-width: 370px) { .slogan { font-size: 17px; } }
 </style>
 </head>
 <body>
-  <img src="../logo.png?v=2" width="750" height="510" alt="Althea Properties Milano">
-  <h1>RESTIAMO IN CONTATTO</h1>
-  <div class="rombo" aria-hidden="true"><i></i></div>
-  <p class="nome">Valentina Gionfola</p>
-  <a class="salva" href="althea-properties.vcf" download>SALVA IL CONTATTO</a>
-  <ul>
-    <li><a href="tel:+393884224554"><span>CHIAMACI</span><strong>+39 388 422 4554</strong></a></li>
-    <li><a href="mailto:info@altheaproperties.it"><span>SCRIVICI</span><strong>info@altheaproperties.it</strong></a></li>
-    <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Via+Antonio+Fogazzaro+1+20135+Milano"><span>VIENI A TROVARCI</span><strong>Via Antonio Fogazzaro 1<br>20135 Milano</strong></a></li>
-    <li><a href="https://altheaproperties.it/"><span>IL SITO</span><strong>altheaproperties.it</strong></a></li>
-  </ul>
+  <header class="alto">
+    <img src="../logo.png?v=2" width="750" height="510" alt="Althea Properties Milano">
+    <p class="sopra">REAL ESTATE · MILANO</p>
+    <h1 class="slogan">Selezioniamo proprietà straordinarie<br><em>per chi cerca più di una casa.</em></h1>
+    <p class="benvenuto">Ogni casa inizia da un incontro.<br>Restiamo in contatto.</p>
+  </header>
+  <main class="basso">
+    <div class="rombo" aria-hidden="true"><i></i></div>
+    <p class="nome">Valentina Gionfola</p>
+    <a class="salva" href="althea-properties.vcf" download>SALVA IL CONTATTO</a>
+    <p class="nota">Tutti i nostri riferimenti, nella tua rubrica.</p>
+    <p class="titoletto">UN FILO DIRETTO CON ALTHEA</p>
+    <ul>
+      <li><a href="tel:+393884224554"><span>CHIAMACI</span><strong>+39 388 422 4554</strong></a></li>
+      <li><a href="mailto:info@altheaproperties.it"><span>SCRIVICI</span><strong>info@altheaproperties.it</strong></a></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Via+Antonio+Fogazzaro+1+20135+Milano"><span>VIENI A TROVARCI</span><strong>Via Antonio Fogazzaro 1<br>20135 Milano</strong></a></li>
+      <li><a href="https://altheaproperties.it/"><span>IL SITO</span><strong>altheaproperties.it</strong></a></li>
+    </ul>
+  </main>
 </body>
 </html>
